@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300;1,9..40,400&family=DM+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: #FAFAF8;
+  --foreground: #1A1A1A;
+  --card: #FFFFFF;
+  --card-foreground: #1A1A1A;
+  --popover: #FFFFFF;
+  --popover-foreground: #1A1A1A;
+  --primary: #1A1A1A;
+  --primary-foreground: #FFFFFF;
+  --secondary: #F5F5F3;
+  --secondary-foreground: #1A1A1A;
+  --muted: #F5F5F3;
+  --muted-foreground: #8A8A8A;
+  --accent: #F5F0F0;
+  --accent-foreground: #1A1A1A;
+  --destructive: #D4534B;
+  --border: #ECECEC;
+  --input: #ECECEC;
+  --ring: #C4A7A7;
+  --chart-1: #C4A7A7;
+  --chart-2: #E8DEDE;
+  --chart-3: #1A1A1A;
+  --chart-4: #8A8A8A;
+  --chart-5: #B0B0B0;
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #1A1A1A;
+  --sidebar-primary: #1A1A1A;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #F5F0F0;
+  --sidebar-accent-foreground: #1A1A1A;
+  --sidebar-border: #ECECEC;
+  --sidebar-ring: #C4A7A7;
+}
+
+* {
+  border-color: var(--color-border);
+  outline-color: var(--color-ring);
+}
+
+body {
+  background-color: #FAFAF8;
+  color: #1A1A1A;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .font-display {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-mono, code, kbd {
+  font-family: 'DM Mono', monospace;
+}
+
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #D8D8D8; border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: #B0B0B0; }
+
+/* Ava chat markdown */
+.ava-markdown h1, .ava-markdown h2, .ava-markdown h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  margin: 0.75em 0 0.25em;
+  color: #1A1A1A;
+}
+.ava-markdown h1 { font-size: 1.1em; }
+.ava-markdown h2 { font-size: 1em; }
+.ava-markdown h3 { font-size: 0.95em; }
+.ava-markdown p { margin: 0.4em 0; }
+.ava-markdown ul, .ava-markdown ol { margin: 0.3em 0; padding-left: 1.4em; }
+.ava-markdown li { margin: 0.15em 0; }
+.ava-markdown strong { font-weight: 600; color: #1A1A1A; }
+.ava-markdown code {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.9em;
+  background: #F5F5F3;
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+}
+.ava-markdown pre {
+  background: #F5F5F3;
+  padding: 0.75em;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 0.5em 0;
+}
+.ava-markdown pre code { background: none; padding: 0; }
+.ava-markdown hr { border: none; border-top: 1px solid #ECECEC; margin: 0.75em 0; }
+.ava-markdown a { color: #C4A7A7; text-decoration: underline; }
